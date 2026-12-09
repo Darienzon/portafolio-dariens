@@ -1,0 +1,29 @@
+---
+import { Languages, ShieldCheck } from "lucide-astro";
+---
+
+<header class="sticky top-0 z-50 backdrop-blur-md bg-[#070812]/80 border-b border-indigo-500/15">
+  <nav class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2 font-['JetBrains_Mono',monospace] font-semibold text-slate-100 hover:text-purple-400 transition-colors">
+      <ShieldCheck class="w-5 h-5 text-purple-400" />
+      <span>dariens<span class="text-purple-400">.dev</span></span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-7 text-sm text-slate-300">
+      <a href="#perfil" data-i18n="nav.about" class="hover:text-purple-300 transition-colors">Perfil</a>
+      <a href="#experiencia" data-i18n="nav.experience" class="hover:text-purple-300 transition-colors">Experiencia</a>
+      <a href="#proyectos" data-i18n="nav.projects" class="hover:text-purple-300 transition-colors">Proyectos</a>
+      <a href="#ctf" data-i18n="nav.ctf" class="hover:text-purple-300 transition-colors">CTFs</a>
+      <a href="#contacto" data-i18n="nav.contact" class="hover:text-purple-300 transition-colors">Contacto</a>
+    </div>
+
+    <button
+      id="lang-toggle"
+      aria-label="Cambiar idioma"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-['JetBrains_Mono',monospace] font-semibold bg-indigo-950/60 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-all cursor-pointer"
+    >
+      <Languages class="w-3.5 h-3.5 text-purple-400" />
+      <span id="lang-label">EN</span>
+    </button>
+  </nav>
+</header>

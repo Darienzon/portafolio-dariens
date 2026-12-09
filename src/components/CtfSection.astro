@@ -1,0 +1,174 @@
+---
+import { Flag, Trophy, ExternalLink, Newspaper, ShieldAlert, Award, FileCheck } from "lucide-astro";
+import { translations } from "../i18n/translation";
+
+const seminars = translations.es.ctf.seminars;
+---
+
+<section id="ctf" class="max-w-5xl mx-auto px-6 py-20 border-t border-indigo-500/10">
+  <div class="reveal mb-12">
+    <h2 data-i18n="ctf.title" class="text-3xl font-bold text-white mb-2">Ciberseguridad & CTFs</h2>
+    <p data-i18n="ctf.subtitle" class="text-slate-400">
+      Evolución competitiva y aprendizaje ofensivo/defensivo a lo largo de mi carrera.
+    </p>
+  </div>
+
+  <!-- Fila 1: Trayectoria Campo de Marte (2025) + Podio Campo de Marte (2026) -->
+  <div class="grid md:grid-cols-5 gap-6 items-stretch mb-6">
+    <!-- Trayectoria desde primer año + Entrevista Portal INACAP -->
+    <div class="reveal md:col-span-2 p-6 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 flex flex-col justify-between gap-6">
+      <div>
+        <div class="w-10 h-10 rounded-xl bg-blue-950/70 border border-blue-500/30 flex items-center justify-center text-blue-400 mb-4">
+          <Flag class="w-5 h-5" />
+        </div>
+        <h3 data-i18n="ctf.trajectoryTitle" class="text-lg font-semibold text-white mb-2">
+          Trayectoria en Campo de Marte (2024 – 2026)
+        </h3>
+        <p data-i18n="ctf.trajectoryDesc" class="text-sm text-slate-400 leading-relaxed mb-4">
+          Competidor constante en distintas ediciones del CTF Campo de Marte desde mi primer año universitario (sedes INACAP Valparaíso y UTFSM), resolviendo retos de explotación web, hardware/firmware, criptografía y escalada de privilegios.
+        </p>
+
+        <blockquote
+          data-i18n="ctf.pressQuote"
+          class="text-xs italic text-slate-300/90 border-l-2 border-blue-500/50 pl-3 py-1 bg-blue-950/20 rounded-r-lg"
+        >
+          “Participar en Campo de Marte te conecta con lo que realmente se vive en el mundo de la ciberseguridad.”
+        </blockquote>
+      </div>
+
+      <div>
+        <a
+          href="https://portal.inacap.cl/w/inacap-valpara%C3%ADso-impulsa-la-ciberseguridad-con-nueva-edici%C3%B3n-de-campo-de-marte-2025"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 text-xs font-medium text-blue-300 hover:text-blue-200 transition-colors"
+        >
+          <Newspaper class="w-3.5 h-3.5 shrink-0" />
+          <span data-i18n="ctf.pressBtn">Entrevista en edición Campo de Marte 2025 (INACAP)</span>
+          <ExternalLink class="w-3 h-3 shrink-0" />
+        </a>
+      </div>
+    </div>
+
+    <!-- Tarjeta destacada con enlace a la publicación de LinkedIn (2026) -->
+    <div class="reveal md:col-span-3 p-6 md:p-8 rounded-2xl bg-gradient-to-br from-indigo-950/70 via-[#120d26] to-purple-950/60 border border-purple-500/35 relative overflow-hidden flex flex-col justify-between">
+      <div class="absolute -right-8 -top-8 w-40 h-40 bg-purple-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-['JetBrains_Mono',monospace] bg-purple-500/15 text-purple-200 border border-purple-400/30 mb-4">
+          <Trophy class="w-3.5 h-3.5 text-amber-400" />
+          <span data-i18n="ctf.highlightBadge">Edición 2026 • UTFSM</span>
+        </div>
+
+        <h3 data-i18n="ctf.highlightTitle" class="text-xl md:text-2xl font-bold text-white mb-3">
+          Top 6 Individual (de 63) & Múltiples First Bloods
+        </h3>
+
+        <p data-i18n="ctf.highlightDesc" class="text-sm md:text-base text-slate-300 leading-relaxed mb-6">
+          4.540 puntos y 8 flags capturadas en Campo de Marte 2026, destacando en desafíos de Hardware e IoT.
+        </p>
+      </div>
+
+      <div>
+        <a
+          href="https://lnkd.in/p/dsK7GXWm"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium bg-white/10 hover:bg-white/15 text-white border border-white/15 transition-all"
+        >
+          <span data-i18n="ctf.linkedinBtn">Ver publicación en LinkedIn</span>
+          <ExternalLink class="w-4 h-4 text-purple-300" />
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fila 2: GlitchRange Attack & Defense y Torneo Interuniversitario INACAP -->
+  <div class="reveal p-6 md:p-7 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-indigo-400/40 transition-colors mb-12">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-indigo-950/80 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
+          <ShieldAlert class="w-5 h-5" />
+        </div>
+        <div>
+          <span
+            data-i18n="ctf.interUnivBadge"
+            class="text-xs font-['JetBrains_Mono',monospace] text-indigo-300 block mb-0.5"
+          >
+            Ataque & Defensa • Competencia Interuniversitaria
+          </span>
+          <h3 data-i18n="ctf.interUnivTitle" class="text-lg font-semibold text-white">
+            GlitchRange Attack & Defense y Torneo Interuniversitario INACAP
+          </h3>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <span class="text-xs font-['JetBrains_Mono',monospace] px-2.5 py-1 rounded-md bg-slate-900 text-slate-300 border border-slate-800">
+          Attack & Defense
+        </span>
+        <span class="text-xs font-['JetBrains_Mono',monospace] px-2.5 py-1 rounded-md bg-slate-900 text-slate-300 border border-slate-800">
+          Blue / Red Team
+        </span>
+      </div>
+    </div>
+
+    <p data-i18n="ctf.interUnivDesc" class="text-sm text-slate-400 leading-relaxed md:pl-[52px]">
+      Participación en simulación de ciberseguridad Attack & Defense en GlitchRange y en el encuentro interuniversitario realizado en INACAP Valparaíso junto a compañeros de carrera, enfrentando a equipos de Duoc UC y UTFSM en defensa de servicios en tiempo real y explotación.
+    </p>
+  </div>
+
+  <!-- Fila 3: Seminarios & Certificaciones de Participación (PDI y ESET) -->
+  <div class="reveal">
+    <div class="flex items-center gap-2.5 mb-5">
+      <Award class="w-5 h-5 text-purple-400" />
+      <h3 data-i18n="ctf.seminarsTitle" class="text-xl font-semibold text-white">
+        Seminarios & Certificaciones de Participación
+      </h3>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      {
+        seminars.map((sem, idx) => (
+          <div class="p-6 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-purple-500/40 transition-all duration-300 flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span
+                  data-i18n={`ctf.seminars.${idx}.issuer`}
+                  class="text-xs font-['JetBrains_Mono',monospace] text-purple-300"
+                >
+                  {sem.issuer}
+                </span>
+              </div>
+
+              <h4 data-i18n={`ctf.seminars.${idx}.title`} class="text-base md:text-lg font-semibold text-white mb-1">
+                {sem.title}
+              </h4>
+
+              <p data-i18n={`ctf.seminars.${idx}.date`} class="text-xs text-indigo-300/90 mb-3">
+                {sem.date}
+              </p>
+
+              <p data-i18n={`ctf.seminars.${idx}.description`} class="text-sm text-slate-400 leading-relaxed">
+                {sem.description}
+              </p>
+            </div>
+
+            <div>
+              <a
+                href={sem.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-950/70 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-colors"
+              >
+                <FileCheck class="w-4 h-4 text-purple-400" />
+                <span data-i18n="ctf.viewCertBtn">Ver certificado (PDF)</span>
+                <ExternalLink class="w-3.5 h-3.5 opacity-75" />
+              </a>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
