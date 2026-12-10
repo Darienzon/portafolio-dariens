@@ -1,0 +1,143 @@
+---
+import { Award, GraduationCap, FileCheck, ExternalLink, Clock, BookOpen } from "lucide-astro";
+import { translations } from "../i18n/translation";
+
+const academicCerts = translations.es.certificates.academic;
+const seminarCerts = translations.es.certificates.seminars;
+---
+
+<section id="certificados" class="max-w-5xl mx-auto px-6 py-20 border-t border-indigo-500/10">
+  <div class="reveal mb-12">
+    <h2 data-i18n="certificates.title" class="text-3xl font-bold text-white mb-2">
+      Certificados & Formación
+    </h2>
+    <p data-i18n="certificates.subtitle" class="text-slate-400">
+      Certificaciones académicas respaldadas por INACAP y participación en seminarios de ciberseguridad.
+    </p>
+  </div>
+
+  <!-- Subsección 1: Certificados Académicos INACAP -->
+  <div class="reveal mb-12">
+    <div class="flex items-center gap-2.5 mb-6">
+      <GraduationCap class="w-5 h-5 text-blue-400" />
+      <h3 data-i18n="certificates.academicTitle" class="text-xl font-semibold text-white">
+        Certificaciones Académicas — INACAP
+      </h3>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      {
+        academicCerts.map((cert, idx) => (
+          <article class="p-6 rounded-2xl bg-[#0c0e1d]/90 border border-indigo-500/20 hover:border-purple-500/45 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-['JetBrains_Mono',monospace] text-blue-300">
+                  INACAP
+                </span>
+                <span
+                  data-i18n={`certificates.academic.${idx}.hours`}
+                  class="inline-flex items-center gap-1 text-[11px] font-['JetBrains_Mono',monospace] px-2.5 py-0.5 rounded-full bg-blue-950/60 text-blue-200 border border-blue-500/30"
+                >
+                  <Clock class="w-3 h-3" />
+                  {cert.hours}
+                </span>
+              </div>
+
+              <h4 data-i18n={`certificates.academic.${idx}.title`} class="text-base md:text-lg font-semibold text-white mb-3 leading-snug">
+                {cert.title}
+              </h4>
+
+              <div class="space-y-1.5 mb-4">
+                <span
+                  data-i18n="certificates.subjectsLabel"
+                  class="inline-flex items-center gap-1.5 text-[11px] font-['JetBrains_Mono',monospace] text-slate-400 uppercase tracking-wider"
+                >
+                  <BookOpen class="w-3 h-3 text-purple-400" />
+                  Asignaturas aprobadas
+                </span>
+                <ul class="space-y-1">
+                  {cert.subjects.map((sub, subIdx) => (
+                    <li
+                      data-i18n={`certificates.academic.${idx}.subjects.${subIdx}`}
+                      class="text-xs text-slate-300/90 pl-3 border-l border-purple-500/40"
+                    >
+                      {sub}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-indigo-500/15 flex items-center justify-between gap-2">
+              <span class="text-[10px] font-['JetBrains_Mono',monospace] text-slate-500">
+                ID: {cert.code}
+              </span>
+              <a
+                href={cert.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-950/70 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-colors"
+              >
+                <FileCheck class="w-3.5 h-3.5 text-purple-400" />
+                <span data-i18n="certificates.viewCertBtn">Ver credencial</span>
+                <ExternalLink class="w-3 h-3 opacity-75" />
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+
+  <!-- Subsección 2: Seminarios & Certificaciones Complementarias -->
+  <div class="reveal">
+    <div class="flex items-center gap-2.5 mb-6">
+      <Award class="w-5 h-5 text-purple-400" />
+      <h3 data-i18n="certificates.seminarsTitle" class="text-xl font-semibold text-white">
+        Seminarios & Certificaciones Complementarias
+      </h3>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      {
+        seminarCerts.map((sem, idx) => (
+          <div class="p-6 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-purple-500/40 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between gap-5">
+            <div>
+              <span
+                data-i18n={`certificates.seminars.${idx}.issuer`}
+                class="text-xs font-['JetBrains_Mono',monospace] text-purple-300 block mb-2"
+              >
+                {sem.issuer}
+              </span>
+
+              <h4 data-i18n={`certificates.seminars.${idx}.title`} class="text-base md:text-lg font-semibold text-white mb-1 leading-snug">
+                {sem.title}
+              </h4>
+
+              <p data-i18n={`certificates.seminars.${idx}.date`} class="text-xs text-indigo-300/90 mb-3">
+                {sem.date}
+              </p>
+
+              <p data-i18n={`certificates.seminars.${idx}.description`} class="text-sm text-slate-400 leading-relaxed">
+                {sem.description}
+              </p>
+            </div>
+
+            <div>
+              <a
+                href={sem.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-950/70 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-colors"
+              >
+                <FileCheck class="w-4 h-4 text-purple-400" />
+                <span data-i18n="certificates.viewCertBtn">Ver credencial</span>
+                <ExternalLink class="w-3.5 h-3.5 opacity-75" />
+              </a>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -5,6 +5,7 @@ export const translations = {
       experience: "Experiencia",
       projects: "Proyectos",
       ctf: "CTFs",
+      certificates: "Certificados",
       contact: "Contacto",
     },
     hero: {
@@ -12,8 +13,9 @@ export const translations = {
       greeting: "Hola, soy",
       role: "Desarrollador Full-Stack | DevSecOps & Soporte TI",
       academic:
-        "Titulado de Analista Programador y estudiante de 3er año de Ingeniería en Ciberseguridad en INACAP Valparaíso (próximamente en 4to y último año). Apasionado por explorar nuevas tecnologías, automatizar procesos y aprender constantemente entre el desarrollo, la seguridad y el soporte TI.",
+        "Titulado de Analista Programador y estudiante de 3er año de Ingeniería en Ciberseguridad en INACAP Valparaíso (próximamente en mi 4to y último año). Busco mi próxima oportunidad en roles Junior de Desarrollo, DevSecOps o Soporte TI, aportando entusiasmo tecnológico, aprendizaje continuo y foco en resolver problemas reales.",
       ctaProjects: "Ver Proyectos",
+      ctaCv: "Descargar CV",
       ctaContact: "Contactar",
     },
     experience: {
@@ -26,7 +28,7 @@ export const translations = {
           period: "360 Horas • Completada",
           description:
             "Desarrollo y mantenimiento a equipos y configuración de seguimiento analítico con Google Analytics.",
-          tags: ["Desarrollo Web", "Metricas", "Google Analytics"],
+          tags: ["Desarrollo Web", "Métricas", "Google Analytics"],
         },
         {
           role: "Soporte TI (Software) & Desarrollador Freelance",
@@ -45,7 +47,7 @@ export const translations = {
       viewProject: "Ver despliegue",
       items: [
         {
-          title: "Plataforma Coworking (TMM)",
+          title: "Plataforma de Talleres (TMM)",
           status: "Desligue de cliente",
           description:
             "Aplicación web full-stack para gestión de reservas de talleres. Desarrollada con arquitectura moderna y desplegada en la nube.",
@@ -64,7 +66,7 @@ export const translations = {
           isClientStopped: false,
         },
         {
-          title: "Telemetría IoT & Hardware ",
+          title: "Telemetría IoT & Hardware",
           status: "Proyecto Universitario",
           description:
             "Sistema de captura de datos ambientales mediante Arduino UNO y M5StickC PLUS2 con comunicación UART y alertas automatizadas vía Telegram Bot, además de escáneres Wi-Fi/BLE en C++.",
@@ -92,8 +94,40 @@ export const translations = {
       interUnivTitle: "GlitchRange Attack & Defense y Torneo Interuniversitario INACAP",
       interUnivDesc:
         "Participación en simulación de ciberseguridad Attack & Defense en GlitchRange y en el encuentro interuniversitario realizado en INACAP Valparaíso junto a compañeros de carrera, enfrentando a equipos de Duoc UC y UTFSM en defensa de servicios en tiempo real y explotación.",
-      seminarsTitle: "Seminarios & Certificaciones de Participación",
-      viewCertBtn: "Ver certificado (PDF)",
+    },
+    certificates: {
+      title: "Certificados & Formación",
+      subtitle: "Certificaciones académicas respaldadas por INACAP y participación en seminarios de ciberseguridad.",
+      academicTitle: "Certificaciones Académicas — INACAP",
+      seminarsTitle: "Seminarios & Certificaciones Complementarias",
+      subjectsLabel: "Asignaturas aprobadas",
+      viewCertBtn: "Ver credencial",
+      academic: [
+        {
+          title: "Desarrollador Full Stack",
+          hours: "144 hrs",
+          subjects: ["Programación Front End (72 hrs)", "Programación Back End (72 hrs)"],
+          code: "334832E374795E6C",
+          pdf: "/certificados/Cert-FullStack.pdf",
+        },
+        {
+          title: "Desarrollo de Aplicaciones Iniciales",
+          hours: "162 hrs",
+          subjects: [
+            "Introducción a la Programación Segura (90 hrs)",
+            "Programación Orientada a Objeto Seguro (72 hrs)",
+          ],
+          code: "16687D59DED28B49",
+          pdf: "/certificados/Cert-AppsIniciales.pdf",
+        },
+        {
+          title: "Infraestructura TI Segura",
+          hours: "144 hrs",
+          subjects: ["Fundamentos de Seguridad de la Información (72 hrs)", "Sistemas Operativos (72 hrs)"],
+          code: "387F215B6EF27FB1",
+          pdf: "/certificados/Cert-Inf-Segura.pdf",
+        },
+      ],
       seminars: [
         {
           issuer: "Policía de Investigaciones de Chile (PDI)",
@@ -111,12 +145,20 @@ export const translations = {
             "Jornada presencial sobre amenazas emergentes, defensa corporativa y tendencias en seguridad digital.",
           pdf: "/certificados/eset-security-days-2025.pdf",
         },
+        {
+          issuer: "8dot8 Academy",
+          title: "[ FUNDCIA ] Fundamentos de Hacking con Inteligencia Artificial",
+          date: "Abril 2026 • Serie: cert_05lv2wc4",
+          description:
+            "Certificación enfocada en Red Team aplicado a Inteligencia Artificial, abordando fundamentos y técnicas de jailbreaking en modelos de IA.",
+          pdf: "https://www.linkedin.com/in/dariens-reyes-963b13334/overlay/Certifications/1370812235/treasury/?profileId=ACoAAFQrrpsBOsDoZC8uYzsZebyiDfCYbHKAyEY&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_media_list%3BkE1XnbQlTrGIMLtRt18QQQ%3D%3D",
+        },
       ],
     },
     footer: {
       title: "¿Conversamos?",
       subtitle:
-        "Abierto a oportunidades en Desarrollo Full-Stack, DevSecOps Jr., Soporte TI o Ciberseguridad.",
+        "Abierto a oportunidades en Desarrollo Full-Stack, DevSecOps Jr., Soporte TI o Seguridad de la Información.",
       copyEmail: "Copiar correo",
       copied: "¡Correo copiado!",
     },
@@ -127,6 +169,7 @@ export const translations = {
       experience: "Experience",
       projects: "Projects",
       ctf: "CTFs",
+      certificates: "Certificates",
       contact: "Contact",
     },
     hero: {
@@ -134,8 +177,9 @@ export const translations = {
       greeting: "Hi, I'm",
       role: "Full-Stack Developer | DevSecOps & IT Support",
       academic:
-        "Graduated Programmer Analyst and 3rd-year Cybersecurity Engineering student at INACAP Valparaíso (soon entering my 4th and final year). Passionate about exploring new technologies, automating workflows, and continuously learning across development, security, and IT support.",
+        "Graduated Programmer Analyst and 3rd-year Cybersecurity Engineering student at INACAP Valparaíso (soon entering my 4th and final year). Looking for my next opportunity in Junior Development, DevSecOps, or IT Support roles, bringing tech enthusiasm, continuous learning, and a focus on solving real-world problems.",
       ctaProjects: "View Projects",
+      ctaCv: "Download CV",
       ctaContact: "Get in Touch",
     },
     experience: {
@@ -143,11 +187,11 @@ export const translations = {
       subtitle: "Bridging software development, applied security, and technical troubleshooting.",
       items: [
         {
-          role: "Professional Internship — Web Development, Metrics & IT Support",
+          role: "Professional Internship — Web Development, Analytics & IT Support",
           company: "Virtualizar",
           period: "360 Hours • Completed",
           description:
-            "Equipment development and maintenance, and analytics tracking setup with Google Analytics.",
+            "Web development, equipment maintenance, and analytics tracking setup with Google Analytics.",
           tags: ["Web Development", "Metrics", "Google Analytics"],
         },
         {
@@ -167,7 +211,7 @@ export const translations = {
       viewProject: "View deployment",
       items: [
         {
-          title: "Coworking Platform (TMM)",
+          title: "Workshop Booking Platform (TMM)",
           status: "Client Disengaged",
           description:
             "Full-stack web application for workshop booking management. Built with a modern architecture and cloud backend.",
@@ -214,8 +258,40 @@ export const translations = {
       interUnivTitle: "GlitchRange Attack & Defense & INACAP Inter-University CTF",
       interUnivDesc:
         "Participated in a GlitchRange Attack & Defense simulation and the inter-university CTF hosted at INACAP Valparaíso alongside classmates, competing against teams from Duoc UC and UTFSM in real-time service defense and exploitation.",
-      seminarsTitle: "Seminars & Participation Certificates",
-      viewCertBtn: "View certificate (PDF)",
+    },
+    certificates: {
+      title: "Certificates & Training",
+      subtitle: "Academic certifications issued by INACAP and cybersecurity seminar participation.",
+      academicTitle: "Academic Certifications — INACAP",
+      seminarsTitle: "Seminars & Complementary Certifications",
+      subjectsLabel: "Completed courses",
+      viewCertBtn: "View credential",
+      academic: [
+        {
+          title: "Full Stack Developer",
+          hours: "144 hrs",
+          subjects: ["Front-End Programming (72 hrs)", "Back-End Programming (72 hrs)"],
+          code: "334832E374795E6C",
+          pdf: "/certificados/Cert-FullStack.pdf",
+        },
+        {
+          title: "Initial Application Development",
+          hours: "162 hrs",
+          subjects: [
+            "Introduction to Secure Programming (90 hrs)",
+            "Secure Object-Oriented Programming (72 hrs)",
+          ],
+          code: "16687D59DED28B49",
+          pdf: "/certificados/Cert-AppsIniciales.pdf",
+        },
+        {
+          title: "Secure IT Infrastructure",
+          hours: "144 hrs",
+          subjects: ["Information Security Fundamentals (72 hrs)", "Operating Systems (72 hrs)"],
+          code: "387F215B6EF27FB1",
+          pdf: "/certificados/Cert-Inf-Segura.pdf",
+        },
+      ],
       seminars: [
         {
           issuer: "Investigations Police of Chile (PDI)",
@@ -233,12 +309,20 @@ export const translations = {
             "In-person seminar covering emerging threats, corporate defense, and digital security trends.",
           pdf: "/certificados/eset-security-days-2025.pdf",
         },
+        {
+          issuer: "8dot8 Academy",
+          title: "[ FUNDCIA ] Fundamentals of Hacking with Artificial Intelligence",
+          date: "April 2026 • Serial: cert_05lv2wc4",
+          description:
+            "Certification focused on Red Teaming applied to Artificial Intelligence, covering fundamentals and jailbreaking techniques on AI models.",
+          pdf: "https://www.linkedin.com/in/dariens-reyes-963b13334/overlay/Certifications/1370812235/treasury/?profileId=ACoAAFQrrpsBOsDoZC8uYzsZebyiDfCYbHKAyEY&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_media_list%3BkE1XnbQlTrGIMLtRt18QQQ%3D%3D",
+        },
       ],
     },
     footer: {
       title: "Let's Connect",
       subtitle:
-        "Open to opportunities in Full-Stack Development, Jr. DevSecOps, IT Support, or Cybersecurity.",
+        "Open to opportunities in Full-Stack Development, Jr. DevSecOps, IT Support, or Information Security.",
       copyEmail: "Copy email",
       copied: "Email copied!",
     },

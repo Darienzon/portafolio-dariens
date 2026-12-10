@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
-import { Terminal, ArrowRight, Mail, ChevronLeft, ChevronRight } from "lucide-astro";
+import { Terminal, ArrowRight, Mail, FileDown, ChevronLeft, ChevronRight } from "lucide-astro";
 
 // Carga automáticamente cualquier foto que empiece con "perfil" en src/assets/
 const imageModules = import.meta.glob<{ default: ImageMetadata }>(
@@ -36,10 +36,10 @@ const photos = Object.entries(imageModules)
       </h2>
 
       <p data-i18n="hero.academic" class="text-slate-300/90 text-base md:text-lg leading-relaxed mb-8">
-        Titulado de Analista Programador y estudiante de 3er año de Ingeniería en Ciberseguridad en INACAP Valparaíso (próximamente en 4to y último año). Apasionado por explorar nuevas tecnologías, automatizar procesos y aprender constantemente entre el desarrollo, la seguridad y el soporte TI.
+        Titulado de Analista Programador y estudiante de 3er año de Ingeniería en Ciberseguridad en INACAP Valparaíso (próximamente en mi 4to y último año). Entusiasta de la tecnología y el aprendizaje continuo, siempre buscando nuevos desafíos para construir software seguro y resolver problemas reales.
       </p>
 
-      <div class="flex flex-wrap items-center gap-4">
+      <div class="flex flex-wrap items-center gap-3.5">
         <a
           href="#proyectos"
           class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium text-sm bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white shadow-lg shadow-purple-950/50 transition-all hover:-translate-y-0.5"
@@ -47,6 +47,15 @@ const photos = Object.entries(imageModules)
           <Terminal class="w-4 h-4" />
           <span data-i18n="hero.ctaProjects">Ver Proyectos</span>
           <ArrowRight class="w-4 h-4" />
+        </a>
+
+        <a
+          href="/CV_Dariens_Reyes.pdf"
+          download="CV_Dariens_Reyes.pdf"
+          class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium text-sm bg-indigo-950/60 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-all hover:-translate-y-0.5"
+        >
+          <FileDown class="w-4 h-4 text-purple-400" />
+          <span data-i18n="hero.ctaCv">Descargar CV</span>
         </a>
 
         <a

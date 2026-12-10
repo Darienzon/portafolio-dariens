@@ -1,8 +1,5 @@
 ---
-import { Flag, Trophy, ExternalLink, Newspaper, ShieldAlert, Award, FileCheck } from "lucide-astro";
-import { translations } from "../i18n/translation";
-
-const seminars = translations.es.ctf.seminars;
+import { Flag, Trophy, ExternalLink, Newspaper, ShieldAlert } from "lucide-astro";
 ---
 
 <section id="ctf" class="max-w-5xl mx-auto px-6 py-20 border-t border-indigo-500/10">
@@ -84,7 +81,7 @@ const seminars = translations.es.ctf.seminars;
   </div>
 
   <!-- Fila 2: GlitchRange Attack & Defense y Torneo Interuniversitario INACAP -->
-  <div class="reveal p-6 md:p-7 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-indigo-400/40 transition-colors mb-12">
+  <div class="reveal p-6 md:p-7 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-indigo-400/40 transition-colors">
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-3">
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-xl bg-indigo-950/80 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
@@ -116,59 +113,5 @@ const seminars = translations.es.ctf.seminars;
     <p data-i18n="ctf.interUnivDesc" class="text-sm text-slate-400 leading-relaxed md:pl-[52px]">
       Participación en simulación de ciberseguridad Attack & Defense en GlitchRange y en el encuentro interuniversitario realizado en INACAP Valparaíso junto a compañeros de carrera, enfrentando a equipos de Duoc UC y UTFSM en defensa de servicios en tiempo real y explotación.
     </p>
-  </div>
-
-  <!-- Fila 3: Seminarios & Certificaciones de Participación (PDI y ESET) -->
-  <div class="reveal">
-    <div class="flex items-center gap-2.5 mb-5">
-      <Award class="w-5 h-5 text-purple-400" />
-      <h3 data-i18n="ctf.seminarsTitle" class="text-xl font-semibold text-white">
-        Seminarios & Certificaciones de Participación
-      </h3>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-6">
-      {
-        seminars.map((sem, idx) => (
-          <div class="p-6 rounded-2xl bg-[#0c0e1d]/80 border border-indigo-500/20 hover:border-purple-500/40 transition-all duration-300 flex flex-col justify-between gap-5">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-2">
-                <span
-                  data-i18n={`ctf.seminars.${idx}.issuer`}
-                  class="text-xs font-['JetBrains_Mono',monospace] text-purple-300"
-                >
-                  {sem.issuer}
-                </span>
-              </div>
-
-              <h4 data-i18n={`ctf.seminars.${idx}.title`} class="text-base md:text-lg font-semibold text-white mb-1">
-                {sem.title}
-              </h4>
-
-              <p data-i18n={`ctf.seminars.${idx}.date`} class="text-xs text-indigo-300/90 mb-3">
-                {sem.date}
-              </p>
-
-              <p data-i18n={`ctf.seminars.${idx}.description`} class="text-sm text-slate-400 leading-relaxed">
-                {sem.description}
-              </p>
-            </div>
-
-            <div>
-              <a
-                href={sem.pdf}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-950/70 hover:bg-purple-900/50 text-purple-200 border border-purple-500/30 transition-colors"
-              >
-                <FileCheck class="w-4 h-4 text-purple-400" />
-                <span data-i18n="ctf.viewCertBtn">Ver certificado (PDF)</span>
-                <ExternalLink class="w-3.5 h-3.5 opacity-75" />
-              </a>
-            </div>
-          </div>
-        ))
-      }
-    </div>
   </div>
 </section>
